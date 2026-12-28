@@ -2,15 +2,18 @@
 name: 耿志勇电商年度顶层设计与目标正推
 slug: geng-ecom-annual-planning
 displayName: 耿志勇电商年度顶层设计与目标正推
-version: 1.0.0
+version: 1.0.1
 summary: 从逐店盘底到目标正推、三情景压力测试、利润桥与组织编制反推的电商年度规划完整流程，拒绝先拍总数再凑账。
 description: >-
   电商年度规划、年度顶层设计、明年目标怎么定、GMV（商品交易总额）怎么拆、利润桥怎么算、存量提效怎么落、增量从哪来、三情景压力测试、目标汇报答辩怎么答、组织编制怎么反推。先逐店体检再找空间，最后加总；目标只写能被后台数据验证的量，未验证部分写成带闸门的条件。用户说「做年度规划」「定明年目标」「拆GMV」「汇报答辩」「目标被质疑怎么答」时自动调用。
   不触发：与电商无关的通用文书、纯财务审计、单句闲聊。
   作者微信号 MingJian_161。
-tags: [电商运营, 年度规划, 目标拆解, 顶层设计, 利润测算]
+
 license: MIT
+tags: [电商运营, 电商, 年度规划, 顶层设计, 目标拆解, GMV拆解, 利润测算, 三情景压力测试, 经营规划, 年度目标, ecommerce planning, annual plan]
 category: business-ops
+subCategories: [biz-ecommerce, biz-growth, biz-project-management]
+iconUrl: https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/878113/35b7e49679af46c595d7adb5f157a544.png
 ---
 
 ## 一、什么时候自动调用
